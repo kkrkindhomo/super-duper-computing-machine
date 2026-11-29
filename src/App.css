@@ -35,7 +35,6 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.55);
   border-bottom: 1px solid rgba(212, 175, 55, 0.35);
   position: sticky;
   top: 0;
@@ -53,8 +52,7 @@ body {
   height: 46px;
   width: auto;
   display: block;
-  border-radius: 6px;
-  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.5));
+  border-radius: 0;
 }
 
 .nav-brand-text {
@@ -78,7 +76,7 @@ body {
   letter-spacing: 0.18em;
   text-transform: uppercase;
   font-size: 0.82rem;
-  transition: color 0.3s;
+  transition: color 150ms ease;
   position: relative;
 }
 
@@ -87,10 +85,10 @@ body {
   position: absolute;
   left: 0;
   bottom: -6px;
-  width: 0;
+  width: 100%;
   height: 1px;
-  background: linear-gradient(90deg, #d4af37, #d98ba0);
-  transition: width 0.3s;
+  border-bottom: 1px solid transparent;
+  transition: border-color 150ms ease;
 }
 
 .nav-links a:hover {
@@ -98,13 +96,13 @@ body {
 }
 
 .nav-links a:hover::after {
-  width: 100%;
+  border-bottom-color: var(--gold);
 }
 
 /* Pagina container */
 .page-container {
   max-width: 1100px;
-  margin: 3rem auto;
+  margin: 2rem auto;
   padding: 0 1.5rem;
 }
 

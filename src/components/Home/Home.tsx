@@ -11,7 +11,7 @@ export default function Home() {
         <h1>Welkom bij Horny Housewives</h1>
         <p>Een luxueuze ervaring, gesmeed in goud en roze.</p>
 
-        <img className="S1mple" src={S1mple} alt="" style={{ width: '30%', height: 'auto', borderRadius: '12px' }} />
+        <img className="S1mple" src={S1mple} alt="" style={{ width: '30%', height: 'auto', borderRadius: '0' }} />
 
         <button className="like-button" onClick={() => setLikes(likes + 1)}>
           ❤️ {likes} Likes
